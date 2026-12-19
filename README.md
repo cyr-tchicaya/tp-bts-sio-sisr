@@ -11,6 +11,9 @@ Chaque dossier correspond à un TP : objectif, environnement, étapes principale
 | TP | Thème | Technologies |
 | --- | --- | --- |
 | [Docker](docker/) | Conteneurisation d'un service | Docker, Debian, SSH, Nginx |
+| [Approbation de domaine](active-directory-approbation/) | Relation d'approbation entre deux domaines AD | Windows Server, Active Directory, DNS, AGDLP |
+| [Supervision Zabbix](supervision-zabbix/) | Supervision, alertes et rapports | Zabbix 7.0, Debian, Apache, PHP |
+| [Annuaire LDAP](ldap-linux/) *(en cours)* | Centralisation des comptes utilisateurs | LDAP, DHCP, relais DHCP, Linux |
 
 *D'autres TP seront ajoutés au fur et à mesure (DNS, supervision, sécurité, virtualisation…).*
 
